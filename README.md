@@ -3,6 +3,10 @@
 ### Overview
 Numerology Calculator is a small website which gives the user an objective introduction to Numerology, fetched dynamically from Wikipedia, and provides a Pythagorean Numerology reading based on their name and date of birth.
 
+### Screenshots
+![Numerology Calculator screenshot](images/Numerology-calc.png)
+![Numerology About screenshot](images/Numerology-about.png)
+
 ### Features
 #### JavaScript
 This project consists of three JavaScript files and one inline JavaScript block on the index page.
