@@ -1,0 +1,58 @@
+{
+    "destiny" : {
+        "1" : "you are a natural leader. Power is important to you; you are defined by ambition and confidence. Your journey is one of striving to reach your full potential.",
+        "2" : "you are all about connections and relationships. Your vibe is harmony and compassion. Your journey will take you from being an individual to being a collaborator.",
+        "3" : "your challenge is to find your true calling, and then to inspire others to uncover theirs. Wise, honest, and healing; you may be regarded as eccentric by some, but they always listen to your words. Your path may take you to extraordinary places as you help others to do the same.",
+        "4" : "that being of service to others is your main drive. Building a foundation of stability, security, and safety are means of establishing your legacy. Families, inspiring projects, and empire-building is your key to fulfillment.",
+        "5" : "you are independent and adaptable. An adventurer, you are drawn to doing your own thing. Influenced at times by philosophical and spiritual tendencies, your path takes you out of your comfort zone, through danger, and to a place of inspiration for others.",
+        "6" : "that you are naturally caring and nurturing. Feeling responsible for others in your life, you need pay attention to self care. Your journey will take you from self doubt to self confidence.",
+        "7" : "you seek knowlege of various kinds; including the spiritual and philosophical. Society and connection with others is important to you, as is your own personal space to be by yourself. It can be a challenge balancing the extrovert and the introvert in you. Your path is from the fog of ignorance into the light of knowledge. You could become a great teacher or guide.",
+        "8" : "you are unstoppable and conscientious. Your path is right use of power; major challenges for you will be to avoid all its seductions and trappings, as you develop your talents of leadership to improve the lives of others.",
+        "9" : "you are resonating with the flow of higher consciousness and spirituality. At times you may feel frustrated and isolated at others' inability to share your understanding. Your journey is one of self actualization.",
+        "11" : "placeholder 11 destiny",
+        "22" : "placeholder 22 destiny",
+        "33" : "placeholder 33 destiny"
+    },
+    "personality" : {
+        "1" : "placeholder 1 personality",
+        "2" : "placeholder 2 personality",
+        "3" : "placeholder 3 personality",
+        "4" : "placeholder 4 personality",
+        "5" : "placeholder 5 personality",
+        "6" : "placeholder 6 personality",
+        "7" : "placeholder 7 personality",
+        "8" : "placeholder 8 personality",
+        "9" : "placeholder 9 personality",
+        "11" : "placeholder 11 personality",
+        "22" : "placeholder 22 personality",
+        "33" : "placeholder 33 personality"
+    },
+    "soulUrge" : {
+        "1" : "placeholder 1 soul_urge",
+        "2" : "placeholder 2 soul_urge",
+        "3" : "placeholder 3 soul_urge",
+        "4" : "placeholder 4 soul_urge",
+        "5" : "placeholder 5 soul_urge",
+        "6" : "placeholder 6 soul_urge",
+        "7" : "placeholder 7 soul_urge",
+        "8" : "placeholder 8 soul_urge",
+        "9" : "placeholder 9 soul_urge",
+        "11" : "placeholder 11 soul_urge",
+        "22" : "placeholder 22 soul_urge",
+        "33" : "placeholder 33 soul_urge"
+    },
+    "lifePath" : {
+        "1" : "placeholder 1 life_path",
+        "2" : "placeholder 2 life_path",
+        "3" : "placeholder 3 life_path",
+        "4" : "placeholder 4 life_path",
+        "5" : "placeholder 5 life_path",
+        "6" : "placeholder 6 life_path",
+        "7" : "placeholder 7 life_path",
+        "8" : "placeholder 8 life_path",
+        "9" : "placeholder 9 life_path",
+        "11" : "placeholder 11 life_path",
+        "22" : "placeholder 22 life_path",
+        "33" : "placeholder 33 life_path"
+    }
+}

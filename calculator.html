@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+     <!--   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script> -->
+        <link href="css/styles.css" rel="stylesheet">
+        <!-- Older browsers -->
+        <link rel="icon" href="images/favicon.ico" sizes="any">
+        <!-- 2. Desktop browsers -->
+        <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+        <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+        <!-- Apple mobile -->
+        <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+        <!-- Android -->
+        <link rel="manifest" href="images/site.webmanifest">
+        <title>Pythagorean Numerology Calculator</title>
+        <script src="js/calculator.js">
+        </script>
+            </head>
+            <body class="main-page-style">
+                <header>
+
+                    <nav id="navigation">
+                        <script src="js/navigation.js"></script>
+
+                        </nav>
+                </header>
+                <div>
+                <br>
+                <strong>Enter your name and date of birth:</strong>
+                <br>
+                <input class="input-boxes" autocomplete="off" autofocus placeholder="Name Surname" type="text"></input>
+                <input class="input-boxes" type="date" id="start-date" name="start-date">
+                <button id="name" type="button" class="btn btn-primary">Enter</button><br>
+                </div>
+                <p id="destiny"></p>
+                <p id="personality"></p>
+                <p id="soul_urge"></p>
+                <p id="life_path"></p>
+            </body>
+        </html>

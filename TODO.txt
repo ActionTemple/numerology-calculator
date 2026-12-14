@@ -1,0 +1,16 @@
+TODO
+1.  Make 5th CSS class - probably mobile version of main-page-style. DONE
+2.  Input and date input boxes need to respond to enter key being pressed.
+3.  numerology.json needs to be finished.
+4.  Javascript controlling mobile and desktop changes in navigation.js needs to detect screen-
+    size automatically - maybe using an alert.
+5.  Javascript on index.html needs to detect screen size automatically, as above.
+6.  There is a more modern way of fetching from Wikipedia - not Wikimedia API;
+    needs to be investigated, and maybe implemented.
+7.  Favicon isn't very good. Make text bold and corners should be transparent.
+8.  Optimise main image in order to make it load faster.
+
+*** After #1 completed, task can be submitted as the assignment for week 8 ***
+
+https://www.cosmopolitan.com/lifestyle/a39344504/name-numerology-destiny-number/
+https://www.cosmopolitan.com/lifestyle/a37157115/numerology-life-path-number/

@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+        <link href="css/styles.css" rel="stylesheet">
+        <!-- Older browsers -->
+        <link rel="icon" href="images/favicon.ico" sizes="any">
+        <!-- 2. Desktop browsers -->
+        <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+        <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+        <!-- Apple mobile -->
+        <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+        <!-- Android -->
+        <link rel="manifest" href="images/site.webmanifest">
+        <title>Numerology</title>
+    </head>
+    <body class="main-page-style">
+        <header>
+        <nav id="navigation">
+        <script src="js/navigation.js"></script>
+        </nav>
+    </header>
+        <div>
+            <script>
+                // run scipt once DOM content is loaded
+                // check for mobile device or desktop device in order to
+                // set CSS file for the image
+                document.addEventListener('DOMContentLoaded', function() {
+                    desktopImageClass = 'class="index-page-image-desktop"';
+                    mobileImageClass = 'class="index-page-image-mobile"';
+                    imageClass = '';
+                    if (window.innerWidth <= 725) {
+                        imageClass = mobileImageClass;
+                        console.log(imageClass);
+                    } else {
+                        imageClass = desktopImageClass;
+                        console.log(imageClass);
+                    }
+                    document.querySelector('#image').innerHTML = `<img src="images/numerology.png" ${imageClass}></img>`
+                })
+            </script>
+            <br>
+            <div id="image"></div>
+        </div>
+
+
+    </body>
+</html>
+

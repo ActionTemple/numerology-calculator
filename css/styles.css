@@ -1,0 +1,39 @@
+
+
+.main-page-style{
+    color:black;
+    background-color: white;
+    font-family: 'Roboto', sans-serif;
+    font-size: 18px;
+    height: max-content;
+    width: max-width;
+    padding: 35px;
+    border: 10px;
+}
+.references{
+    font-style: italic;
+}
+
+
+.index-page-image-desktop{
+    max-width: 50%;
+    width: 60%;
+    height: auto;
+    margin-left: 55px;
+    background: none;
+}
+
+.index-page-image-mobile{
+    max-width: 100%;
+    height: auto;
+    align-items: center;
+    background: none;
+}
+
+.input-boxes{
+    border-radius: 5px;
+    height: 38px;
+    vertical-align: middle;
+}
+
+
